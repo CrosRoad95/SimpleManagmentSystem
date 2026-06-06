@@ -1,0 +1,6 @@
+@SimpleInventoryManagmentSystem_HostAddress = http://localhost:5283
+
+GET {{SimpleInventoryManagmentSystem_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="SimpleInventoryManagmentSystem.Tests/SimpleInventoryManagmentSystem.Tests.csproj" />
+  <Project Path="SimpleInventoryManagmentSystem/SimpleInventoryManagmentSystem.csproj" />
+</Solution>
